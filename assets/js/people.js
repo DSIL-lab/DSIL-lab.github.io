@@ -447,6 +447,20 @@ function renderLinks(m) {
   if (m.linkedin) {
     parts.push('<a href="' + escapeHtml(m.linkedin) + '" target="_blank" rel="noopener">LinkedIn</a>');
   }
+  if (Array.isArray(m.links)) {
+    for (var i = 0; i < m.links.length; i++) {
+      var entry = m.links[i];
+      if (!entry || typeof entry !== "object") continue;
+      var keys = Object.keys(entry);
+      for (var k = 0; k < keys.length; k++) {
+        var label = keys[k];
+        var url = entry[label];
+        if (url) {
+          parts.push('<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener">' + escapeHtml(label) + '</a>');
+        }
+      }
+    }
+  }
   if (parts.length === 0) return "";
   return '<div class="contact-links">' + parts.join(" ") + "</div>";
 }
@@ -464,7 +478,7 @@ function renderPiExtras(m) {
     html += "</ul>";
   }
 
-  if (m.email || m.scholar || m.linkedin) {
+  if (m.email || m.scholar || m.linkedin || (m.links && m.links.length > 0)) {
     html += "<h2>" + labels.contact + "</h2>";
     if (m.email) html += '<p class="contact-email">' + escapeHtml(m.email) + "</p>";
     html += renderLinks(m);
@@ -515,7 +529,7 @@ function showMember(btn, shouldScrollToDetail) {
     html += renderList(labels.education, m.education, "", true);
     html += renderResearch(m.research);
 
-    if (m.email || m.scholar || m.linkedin) {
+    if (m.email || m.scholar || m.linkedin || (m.links && m.links.length > 0)) {
       html += "<h2>" + labels.contact + "</h2>";
       if (m.email) html += '<p class="contact-email">' + escapeHtml(m.email) + "</p>";
       html += renderLinks(m);

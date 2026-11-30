@@ -40,6 +40,11 @@
         {% if pi.scholar %}
           <a href="{{ pi.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
         {% endif %}
+        {% for link_item in pi.links %}
+          {% for entry in link_item %}
+            <a href="{{ entry[1] }}" target="_blank" rel="noopener">{{ entry[0] }}</a>
+          {% endfor %}
+        {% endfor %}
       </div>
     </div>
   </div>
