@@ -4,11 +4,11 @@ type:
     - domestic-conf
 year: 2026
 
-title: "Electrohydrodynamic jet-printed coplanar waveguide transmission lines for UCIe-based high-speed heterogeneous systems"
+title: "Automated optical detection and thickness estimation of 2D flakes for large-scale FET data acquisition"
 title_url: ""
 
-authors: "<strong>김형준</strong>, <strong>이용우</strong>, <strong>김성주</strong>, <strong>권지민</strong>"
+authors: "<strong>이상현</strong>, <strong>정학순</strong>, <strong>홍수민</strong>, <strong>박민호</strong>, <strong>권지민</strong>"
 
 status: published
-venue: "<em>한국마이크로전자 및 패키징학회 (KMEPS 2026)</em>"
+venue: "<em>한국반도체학술대회 (KCS 2026)</em>"
 ---

@@ -4,10 +4,10 @@ type:
     - domestic-conf
 year: 2024
 
-title: "게이트 절연막 시드층 최적화를 통한 상부 게이트 MoS2 전계효과트랜지스터 제작"
+title: "정렬 탄소나노튜브 채널 전계효과트랜지스터를 위한 탄소나노튜브 번들 제거 공정"
 title_url: ""
 
-authors: "<strong>홍수민</strong>, <strong>구현호</strong>, <strong>박민호</strong>, <strong>정학순</strong>, <strong>권지민</strong>"
+authors: "<strong>신예현</strong>, <strong>음성민</strong>, <strong>정학순</strong>, <strong>권지민</strong>"
 
 status: published
 venue: "한국유연인쇄전자학회 (KFPE 2024 추계)"

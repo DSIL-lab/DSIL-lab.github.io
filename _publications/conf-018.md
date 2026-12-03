@@ -5,11 +5,11 @@ type:
 
 year: 2025
 
-title: "3D-printed organic interposer with embedded fan-out interconnects enabled by additive manufacturing"
+title: "Development of silver EHD jet printing design rules for reliable RF component fabrication"
 title_url: ""
 
-authors: "<strong>정학순</strong>, <strong>권지민</strong>"
+authors: "<strong>Hyeongjun Kim</strong>, <strong>Yongwoo Lee</strong>, <strong>Seongju Kim</strong>, <strong>Jimin Kwon</strong>"
 
 status: published
-venue: "<em>Korean International Semiconductor Conference on Manufacturing Technology 2025 (KISM 2025)</em>"
+venue: "<em>International Symposium on Microelectronics and Packaging 2025 (ISMP 2025)</em>"
 ---

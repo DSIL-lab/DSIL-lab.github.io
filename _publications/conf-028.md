@@ -4,10 +4,10 @@ type:
     - domestic-conf
 year: 2024
 
-title: "정렬 탄소나노튜브 채널 전계효과트랜지스터를 위한 탄소나노튜브 번들 제거 공정"
+title: "패널패키징을 위한 잉크젯 포토레지스트 Cu Bump 공정 개발"
 title_url: ""
 
-authors: "<strong>신예현</strong>, <strong>음성민</strong>, <strong>정학순</strong>, <strong>권지민</strong>"
+authors: "<strong>최유림</strong>, <strong>이용우</strong>, <strong>권지민</strong>"
 
 status: published
 venue: "한국유연인쇄전자학회 (KFPE 2024 추계)"

@@ -1,14 +1,18 @@
 ---
 pub-id: 27
 type:
-    - domestic-conf
-year: 2024
+    # publication type: journal, conference-proceeding, patent, invited-talk, international-conf, domestic-conf
+    - conference-proceeding
+    - international-conf
 
-title: "패널패키징을 위한 잉크젯 포토레지스트 Cu Bump 공정 개발"
-title_url: ""
+year: 2026
 
-authors: "<strong>최유림</strong>, <strong>이용우</strong>, <strong>권지민</strong>"
+title: "Vertical-die (v-die) 3.5D integration for cool ultrahigh-bandwidth memory systems"
+title_url: "https://ieeexplore.ieee.org/abstract/document/11577552"
+
+authors: "<strong>Heesoo Yang</strong><sup>†</sup> (Presenter), <strong>Hyeongjun Kim</strong><sup>†</sup>, <strong>Yurim Choi</strong>, <strong>Seungmin Lee</strong>, Dongyun Kam, <strong>Haksoon Jung</strong>, <strong>Yongwoo Lee</strong>, Seongju Kim, <strong>Jimin Kwon*</strong>"
 
 status: published
-venue: "한국유연인쇄전자학회 (KFPE 2024 추계)"
+venue: "<em>2026 IEEE Symposium on VLSI Technology and Circuits (VLSI)</em>"
 ---
+

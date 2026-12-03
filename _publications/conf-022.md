@@ -5,13 +5,12 @@ type:
     - conference-proceeding
     - international-conf
 
-
 year: 2025
 
-title: "Monolithic 3D integration of III-V HEMTs on glass using ultra-thin dielectric bonding layer: a high-frequency and low-loss active glass platform for sub-THz applications"
-title_url: "https://ieeexplore.ieee.org/document/11353813"
+title: "Thermal evaluation and comparison of CAA and GAA indium tin oxide vertical channel transistors"
+title_url: "https://ieeexplore.ieee.org/document/11353743"
 
-authors: "Jaeyong Jeong<sup>†</sup>, <strong>Yurim Choi</strong><sup>†</sup>, <strong>Seongju Kim</strong>, <strong>Hyeongjun Kim</strong>, <strong>Jimin Kwon*</strong>, Sanghyeon Kim*"
+authors: "Young Suh Song<sup>†</sup>, Jimin Kang<sup>†</sup>, <strong>Hyeonho Gu</strong><sup>†</sup>, Haotian Su, Yuan-Mau Lee, Shan X. Wang, <strong>Jimin Kwon*</strong>, H.-S. Philip Wong*, Eric Pop*"
 
 status: published
 venue: "<em>2025 71th IEEE International Electron Devices Meeting (IEDM)</em>"

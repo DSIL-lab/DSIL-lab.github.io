@@ -4,10 +4,10 @@ type:
     - domestic-conf
 year: 2026
 
-title: "Design rule development of electrohydrodynamic jet printing for UCIe based high-speed interconnections"
+title: "Scaling characteristics of oxide-based vertical channel transistors for gain-cell memory"
 title_url: ""
 
-authors: "<strong>김형준</strong>, <strong>이용우</strong>, <strong>김성주</strong>, <strong>권지민</strong>"
+authors: "<strong>구현호</strong>, <strong>정학순</strong>, <strong>박민호</strong>, <strong>이현진</strong>, <strong>이용우</strong>, <strong>권지민</strong>"
 
 status: published
 venue: "<em>한국반도체학술대회 (KCS 2026)</em>"
