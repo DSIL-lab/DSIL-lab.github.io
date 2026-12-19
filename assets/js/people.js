@@ -77,9 +77,18 @@ function getDisplayName(m) {
   return m.name || "";
 }
 
+// <key>_by_term lists only the terms where <key> changed; a term uses the latest entry at or before it.
+function getValueForTerm(m, key, term) {
+  var byTerm = m[key + "_by_term"];
+  if (!byTerm || !term) return m[key];
+
+  var past = Object.keys(byTerm).filter(function(t) { return compareTermsDesc(t, term) >= 0; }).sort(compareTermsDesc);
+  return past.length > 0 ? byTerm[past[0]] : m[key];
+}
+
 function getDisplayRole(m) {
   if (isKoPage && m["ko-role"]) return m["ko-role"];
-  return m.role || "";
+  return getValueForTerm(m, "role", activeTerm) || "";
 }
 
 function toSiteUrl(path) {
@@ -395,7 +404,9 @@ function updateCardPhotos() {
     var m = JSON.parse(btn.getAttribute("data-member") || "{}");
     var photoUrl = getPhotoForTerm(m, activeTerm);
     var img = btn.querySelector(".member-card-photo");
+    var roleEl = btn.querySelector(".member-card-role");
 
+    if (roleEl) roleEl.textContent = getDisplayRole(m);
     if (!img) continue;
 
     if (photoUrl) {
@@ -527,7 +538,7 @@ function showMember(btn, shouldScrollToDetail) {
     }
 
     html += renderList(labels.education, m.education, "", true);
-    html += renderResearch(m.research);
+    html += renderResearch(getValueForTerm(m, "research", activeTerm));
 
     if (m.email || m.scholar || m.linkedin || (m.links && m.links.length > 0)) {
       html += "<h2>" + labels.contact + "</h2>";
