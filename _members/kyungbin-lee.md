@@ -3,7 +3,10 @@ order: 18
 id: kyungbin-lee
 name: Kyungbin Lee
 group: students     # pi / students / alumni
-role: DB Team
+role: TD Team
+role_by_term:
+  "2026-summer": DB Team
+  "2026-fall": TD Team
 
 photo_by_term:
   "2026-summer": /assets/img/members/2026-summer/이경빈.jpg
