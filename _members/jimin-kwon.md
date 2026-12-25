@@ -15,6 +15,7 @@ terms:
   - "2026-fall"
 
 career:
+  - "Concurrent Appointment / National NanoFab Center (NNFC), <strong>KAIST</strong> (Jan 2027 – Dec 2028)"
   - "Assistant Professor / School of Electrical Engineering & Department of AI Systems, <strong>KAIST</strong> (Apr 2026 – present)"
   - "Assistant Professor / Department of Electrical Engineering, <strong>UNIST</strong> (Aug 2022 – Mar 2026)"
   - "Postdoctoral Researcher / Department of Electrical Engineering, <strong>Stanford University</strong> (Oct 2020 – Aug 2022)"
