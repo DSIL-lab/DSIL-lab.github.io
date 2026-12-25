@@ -4,10 +4,10 @@ type:
     - domestic-conf
 year: 2025
 
-title: "Atomic layer deposition for high-mobility and reliable ITZO thin film transistors"
+title: "Top-gate carbon nanotubes field-effect transistors with buried extension gates for electrostatic doping"
 title_url: ""
 
-authors: "<strong>이현진</strong>, <strong>구현호</strong>, <strong>박민호</strong>, <strong>이용우</strong>, <strong>권지민</strong>"
+authors: "<strong>음성민</strong>, <strong>신예현</strong>, <strong>백승훈</strong>, <strong>정학순</strong>, <strong>권지민</strong>"
 
 status: published
 venue: "<em>한국반도체학술대회 (KCS 2025)</em>"

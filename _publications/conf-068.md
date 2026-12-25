@@ -6,10 +6,10 @@ type:
 
 year: 2026
 
-title: "Machine learning-based surrogate model of thermal simulation for heat sink design"
-title_url: "https://ieeexplore.ieee.org/document/11550638"
+title: "Analysis of shrinkage-induced dimensional mismatch in 3D-printed packaging substrates for flip-chip bonding"
+title_url: "https://ieeexplore.ieee.org/document/11550648"
 
-authors: "Seongju Kim, <strong>Jimin Kwon*</strong>"
+authors: "<strong>Haksoon Jung</strong>, <strong>Yurim Choi</strong>, <strong>Kyungsun Kim</strong>, <strong>Nahyeon Kim</strong>, <strong>Jimin Kwon*</strong>"
 
 status: published
 venue: "<em>2026 International Conference on Electronics Packaging joined with Hybrid Bonding Symposium (ICEP-HBS 2026)</em>"

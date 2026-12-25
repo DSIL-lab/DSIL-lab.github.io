@@ -1,14 +1,15 @@
 ---
 pub-id: 14
 type:
+    # publication type: journal, conference-proceeding, patent, invited-talk, international-conf, domestic-conf
     - international-conf
 
 year: 2025
 
-title: "Reinforcement learning-driven custom liquid micro-channel design for direct liquid cooling in advanced packaging"
+title: "Advanced interconnect design in 3D-printed fan-out interposers"
 title_url: ""
 
-authors: "<strong>Seongju Kim</strong>, <strong>Jimin Kwon*</strong>"
+authors: "<strong>Haksoon Jung</strong>, <strong>Jimin Kwon*</strong>"
 
 status: published
 venue: "<em>International Symposium on Microelectronics and Packaging 2025 (ISMP 2025)</em>"

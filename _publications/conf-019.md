@@ -5,11 +5,11 @@ type:
 
 year: 2025
 
-title: "Radio-frequency signal transmission in organic mixed ionic-electronic conductors"
+title: "3D-printed organic interposer with embedded fan-out interconnects enabled by additive manufacturing"
 title_url: ""
 
-authors: "<strong>Yongwoo Lee</strong>, <strong>Hyeongjun Kim</strong>, <strong>Kyungsun Kim</strong>, <strong>Haksoon Jung</strong>, <strong>Seongju Kim</strong>, <strong>Yurim Choi</strong>, <strong>Sungmin Eum</strong>, <strong>Jimin Kwon*</strong>"
+authors: "<strong>정학순</strong>, <strong>권지민</strong>"
 
 status: published
-venue: "<em>2025 MRS Fall Meeting</em>"
+venue: "<em>Korean International Semiconductor Conference on Manufacturing Technology 2025 (KISM 2025)</em>"
 ---

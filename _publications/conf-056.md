@@ -4,10 +4,10 @@ type:
     - domestic-conf
 year: 2026
 
-title: "T-shaped gate high frequency carbon nanotube field-effect transistors on glass substrates"
+title: "Understanding the interfaces in dimension-limited self-alignment for highly ordered carbon nanotube monolayers"
 title_url: ""
 
-authors: "<strong>음성민</strong>, <strong>신예현</strong>, <strong>백승훈</strong>, <strong>이용우</strong>, <strong>정학순</strong>, <strong>권지민</strong>"
+authors: "<strong>신예현</strong>, <strong>음성민</strong>, <strong>정학순</strong>, <strong>백승훈</strong>, <strong>권지민</strong>"
 
 status: published
 venue: "<em>한국반도체학술대회 (KCS 2026)</em>"

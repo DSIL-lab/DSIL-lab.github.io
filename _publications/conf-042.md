@@ -4,11 +4,11 @@ type:
     - domestic-conf
 year: 2025
 
-title: "Curved through-holes in 3D-printed fanout organic interposer substrate"
+title: "Fabrication of RF transmission lines and antenna using EHD inkjet printing"
 title_url: ""
 
-authors: "<strong>정학순</strong>, <strong>김나현</strong>, <strong>권지민</strong>"
+authors: "<strong>김형준</strong>, <strong>이용우</strong>, <strong>권지민</strong>"
 
 status: published
-venue: "<em>한국마이크로전자 및 패키징학회 (KMEPS 2025)</em>"
+venue: "<em>한국유연인쇄전자학회 (KFPE 2025 춘계)</em>"
 ---

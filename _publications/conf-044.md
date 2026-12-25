@@ -4,11 +4,11 @@ type:
     - domestic-conf
 year: 2025
 
-title: "첨단 반도체 패키징을 위한 3D 프린팅 유기 팬아웃 기판"
+title: "Fabrication of quasi-coaxial through-hole embedded substrate for antenna-in-package using 3D printing"
 title_url: ""
 
-authors: "<strong>정학순</strong>, <strong>김나현</strong>, <strong>권지민</strong>"
+authors: "<strong>김나현</strong>, <strong>정학순</strong>, <strong>권지민</strong>"
 
 status: published
-venue: "<em>2025 한국전기전자재료학회 하계학술대회</em>"
+venue: "<em>한국마이크로전자 및 패키징학회 (KMEPS 2025)</em>"
 ---
