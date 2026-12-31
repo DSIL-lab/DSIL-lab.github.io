@@ -1,5 +1,5 @@
 ---
-order: 5
+order: 4
 date: "Aug 29, 2024"
 slug: nrf-masters-fellowship-2024
 title: "Three Students Selected for the NRF Master's Research Fellowship"

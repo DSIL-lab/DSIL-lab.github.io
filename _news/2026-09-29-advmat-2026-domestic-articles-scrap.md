@@ -1,5 +1,5 @@
 ---
-order: 0
+order: 38
 date: "Sep 29, 2026"
 slug: advmat-2026-domestic-articles-scrap
 title: "[Media Coverage] An AI Semiconductor That Reads the Flow of Motion — Advanced Materials Paper in the News"

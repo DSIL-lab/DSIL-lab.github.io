@@ -1,5 +1,5 @@
 ---
-order: 0
+order: 43
 date: "Dec 21, 2026"
 slug: nnfc-concurrent-appointment
 title: "Prof. Jimin Kwon Receives Concurrent Appointment at National NanoFab Center (NNFC)"
