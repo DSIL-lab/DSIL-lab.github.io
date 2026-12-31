@@ -23,7 +23,7 @@ research:
 - area: Design Technology Co-Optimization (DTCO), Design Automation
 
   topics:
-    - "Physical design automation (Open-source PDK, PnR flow)"
+    - "Physical design automation (PDK, PnR flow)"
     - "3D-stacked logic architectures (CFET, FlipFET)"
     - "Novel-material logic devices (2D TMD, CNT)"
 

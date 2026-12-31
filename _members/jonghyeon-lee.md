@@ -14,7 +14,7 @@ terms:
   
 
 education:
-  - Ph.D / Department of AI Systems, <strong>KAIST</strong> (Aug 2026 – present)"
+  - Ph.D / Department of AI Systems, <strong>KAIST</strong> (Aug 2026 – present)
   - MS / Department of Semiconductor Systems Engineering, Sejong University (Sep 2024 – Aug 2026)
   - BS / Department of Electronic Information and Communication Engineering, Sejong University (Mar 2019 – Aug 2024)
 
