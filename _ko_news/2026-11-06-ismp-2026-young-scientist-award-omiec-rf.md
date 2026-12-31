@@ -1,5 +1,5 @@
 ---
-order: 42
+order: 41
 date: "Nov 06, 2026"
 slug: ismp-2026-young-scientist-award-omiec-rf
 title: "이용우 박사, ISMP 2026 Young Scientist Award 수상"

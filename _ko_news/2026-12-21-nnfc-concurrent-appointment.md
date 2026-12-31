@@ -1,5 +1,5 @@
 ---
-order: 42
+order: 43
 date: "Dec 21, 2026"
 slug: nnfc-concurrent-appointment
 title: "권지민 교수, 나노종합기술원(NNFC) 겸직 발령"

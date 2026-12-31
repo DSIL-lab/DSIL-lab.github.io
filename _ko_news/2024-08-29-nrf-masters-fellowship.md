@@ -1,5 +1,5 @@
 ---
-order: 5
+order: 4
 date: "Aug 29, 2024"
 slug: nrf-masters-fellowship-2024
 title: "구현호 (석사 2년차)·이현진 (석박통합 1년차)·김나현 학생 (석박통합 1년차), 한국연구재단 석사과정생연구장려금 선정"
